@@ -1,0 +1,57 @@
+# TW-Highlight-Languages
+
+**English** · [Français](README.fr.md)
+
+![Status](https://img.shields.io/badge/status-experimental-orange)
+![TiddlyWiki](https://img.shields.io/badge/TiddlyWiki-%E2%89%A55.4.0-blue)
+
+A TiddlyWiki plugin that adds 7 languages to the official Highlight plugin, which colours code blocks: PowerShell, Windows batch files, GLSL, AutoIt, LaTeX, nginx and Apache.
+
+## Overview
+
+The official plugin bundles highlight.js with 36 languages. It also runs every TiddlyWiki module of type `highlight` it finds, whichever plugin the module comes from. This plugin only ships such modules: it overrides nothing, and the official plugin stays unmodified.
+
+| Language | Names to write after the backticks |
+|---|---|
+| PowerShell | `powershell`, `ps`, `ps1`, `pwsh` |
+| Windows batch files | `dos`, `bat`, `cmd` |
+| GLSL | `glsl` |
+| AutoIt | `autoit` |
+| LaTeX | `latex`, `tex` |
+| nginx | `nginx`, `nginxconf` |
+| Apache | `apache`, `apacheconf` |
+
+## Installation
+
+The plugin is not published yet. Build it (see below), then drag `dist/TW-Highlight-Languages-Plugin.json` onto the wiki and reload the page.
+
+It requires TiddlyWiki 5.4.0 or later and the official Highlight plugin.
+
+## Development
+
+Clone [tw-dev](https://github.com/nikorion/tw-dev) next to this repository: `pnpm dev` runs it.
+
+```sh
+pnpm install
+pnpm dev      # dev wiki with hot reload; the URL is printed on start
+pnpm build    # dist/TW-Highlight-Languages-Plugin.json and docs/ (demo wiki)
+```
+
+`pnpm build` alone needs `TIDDLYWIKI_PLUGIN_PATH`: point it to `../tw-dev/.state/TW-Highlight-Languages/plugins`, created by `pnpm dev`.
+
+## Updating highlight.js
+
+The grammars in `src/highlight-languages/modules/` are copied from the npm package `@highlightjs/cdn-assets`, never edited by hand. Their version must match the highlight.js bundled in TiddlyWiki; the script stops when it does not.
+
+1. Update TiddlyWiki, then install the same version of highlight.js, for example `pnpm add -D -E @highlightjs/cdn-assets@11.11.1`.
+2. Run `pnpm vendor:highlight`. It copies the grammars and updates the version in both licence tiddlers.
+
+To add a language, add its highlight.js name to `LANGUAGES` in `scripts/vendor-highlight.cjs` and run the same command.
+
+## Credits
+
+Grammars by the [highlight.js contributors](https://github.com/highlightjs/highlight.js), BSD 3-Clause licence. Developed with assistance from Anthropic Claude for code, review and documentation.
+
+## License
+
+MIT License: see `LICENSE`. The highlight.js licence is in the plugin's `license` tab.

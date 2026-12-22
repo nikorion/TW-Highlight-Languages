@@ -1,0 +1,72 @@
+created: 20261222150000000
+creator: nikorion
+modified: 20261222150000000
+modifier: nikorion
+title: Samples
+type: text/vnd.tiddlywiki
+
+!! PowerShell
+
+```ps
+# Files over 1 MB
+$limit = 1MB
+Get-ChildItem -Path $HOME -Recurse | Where-Object { $_.Length -gt $limit }
+```
+
+!! Batch
+
+```bat
+@echo off
+rem Greets the user
+set NAME=%USERNAME%
+if not "%NAME%"=="" echo Hello %NAME%
+```
+
+!! GLSL
+
+```glsl
+#version 330 core
+uniform float time;
+out vec4 colour;
+void main() {
+  colour = vec4(abs(sin(time)), 0.5, 1.0, 1.0);
+}
+```
+
+!! AutoIt
+
+```autoit
+; Opens Notepad
+Local $title = "Untitled"
+Run("notepad.exe")
+WinWaitActive($title)
+```
+
+!! LaTeX
+
+```tex
+% A formula
+\begin{equation}
+  E = mc^2 \label{eq:energy}
+\end{equation}
+```
+
+!! nginx
+
+```nginx
+server {
+  listen 443 ssl;
+  # Static files
+  location / { root /var/www; }
+}
+```
+
+!! Apache
+
+```apache
+# Redirects to HTTPS
+<VirtualHost *:80>
+  ServerName example.org
+  Redirect permanent / https://example.org/
+</VirtualHost>
+```

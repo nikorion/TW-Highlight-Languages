@@ -1,0 +1,14 @@
+{
+  "title": "$:/plugins/nikorion/highlight-languages",
+  "name": "Highlight Languages",
+  "description": "More languages for the Highlight plugin: PowerShell, batch, GLSL, AutoIt, LaTeX, nginx, Apache",
+  "author": "nikorion",
+  "source": "https://github.com/nikorion/TW-Highlight-Languages",
+  "list": "readme license history",
+  "dependents": "$:/plugins/tiddlywiki/highlight",
+  "version": "0.1.0",
+  "stability": "STABILITY_1_EXPERIMENTAL",
+  "core-version": ">=5.4.0",
+  "type": "application/json",
+  "plugin-type": "plugin"
+}

@@ -1,0 +1,40 @@
+title: $:/plugins/nikorion/highlight-languages/language/fr-FR/readme
+type: text/vnd.tiddlywiki
+
+!! Aperçu
+
+Le plugin officiel Highlight de TiddlyWiki colore les blocs de code de 36 langages. Ce plugin en ajoute 7 :
+
+|!Langage |!Noms à écrire après les accents graves |
+|PowerShell |`powershell`, `ps`, `ps1`, `pwsh` |
+|Fichiers de commandes Windows |`dos`, `bat`, `cmd` |
+|GLSL (shaders OpenGL) |`glsl` |
+|AutoIt |`autoit` |
+|LaTeX |`latex`, `tex` |
+|nginx |`nginx`, `nginxconf` |
+|Apache |`apache`, `apacheconf` |
+
+!! Utilisation
+
+Écrivez le nom du langage juste après les trois accents graves d’ouverture :
+
+<$codeblock code="""```ps
+Get-ChildItem -Recurse | Where-Object Length -gt 1MB
+```""" language="text"/>
+
+```ps
+Get-ChildItem -Recurse | Where-Object Length -gt 1MB
+```
+
+Il n’y a rien à régler. Les couleurs viennent du plugin Highlight ou du thème.
+
+!! Prérequis
+
+* TiddlyWiki 5.4.0 ou plus récent
+* le plugin officiel Highlight (`$:/plugins/tiddlywiki/highlight`)
+
+Rechargez le wiki après avoir installé le plugin.
+
+!! Crédits
+
+Les grammaires viennent de [[highlight.js|https://highlightjs.org]], sans modification. Plugin développé avec l’aide d’Anthropic Claude pour le code, la relecture et la documentation.

@@ -1,0 +1,4 @@
+title: $:/plugins/nikorion/highlight-languages/language/en-GB/history
+type: text/vnd.tiddlywiki
+
+* ''0.1.0'' (2026-12-22) -- First version: PowerShell, batch files, GLSL, AutoIt, LaTeX, nginx and Apache, from highlight.js 11.11.1.
