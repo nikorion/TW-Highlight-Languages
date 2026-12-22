@@ -23,7 +23,14 @@ The official plugin bundles highlight.js with 36 languages. It also runs every T
 
 ## Installation
 
-The plugin is not published yet. Build it (see below), then drag `dist/TW-Highlight-Languages-Plugin.json` onto the wiki and reload the page.
+**Live demo**: [nikorion.github.io/TW-Highlight-Languages](https://nikorion.github.io/TW-Highlight-Languages/), to try the plugin before installing it.
+
+**From the nikorion plugin library** (TiddlyWiki then offers each new version as an update):
+
+1. On [nikorion.github.io/TW-Plugin-Library](https://nikorion.github.io/TW-Plugin-Library/), drag the **nikorion plugin library** button onto your wiki (once per wiki).
+2. Open *Control Panel → Plugins → Get more plugins → Open plugin library*, choose the nikorion tab and install **Highlight Languages**.
+
+**By hand**: download [`TW-Highlight-Languages-Plugin.json`](https://nikorion.github.io/TW-Highlight-Languages/TW-Highlight-Languages-Plugin.json) and drag it onto your wiki, then reload the page.
 
 It requires TiddlyWiki 5.4.0 or later and the official Highlight plugin.
 
