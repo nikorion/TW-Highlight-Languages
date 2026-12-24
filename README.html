@@ -6,7 +6,7 @@
 <meta name="color-scheme" content="dark">
 <meta name="theme-color" content="#14151f">
 <title>TW-Highlight-Languages</title>
-<meta name="description" content="A TiddlyWiki plugin that adds 7 languages to the official Highlight plugin, which colours code blocks: PowerShell, Windows batch files, GLSL, AutoIt, LaTeX,…">
+<meta name="description" content="A TiddlyWiki plugin that adds 8 languages to the official Highlight plugin, which colours code blocks: WikiText (TiddlyWiki&#39;s own language), PowerShell,…">
 <meta name="generator" content="markdown-html">
 <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2032%2032'%3E%3Cdefs%3E%3ClinearGradient%20id='g'%20x1='0'%20y1='0'%20x2='1'%20y2='1'%3E%3Cstop%20offset='0'%20stop-color='%23b8a4ff'/%3E%3Cstop%20offset='.55'%20stop-color='%236fd3f2'/%3E%3Cstop%20offset='1'%20stop-color='%23ff9fcf'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width='32'%20height='32'%20rx='8'%20fill='%2314151f'/%3E%3Cpath%20d='M9%208h9a5%205%200%200%201%200%2010h-4l6%206'%20fill='none'%20stroke='url(%23g)'%20stroke-width='3.2'%20stroke-linecap='round'%20stroke-linejoin='round'/%3E%3Cpath%20d='M9%208v16'%20stroke='url(%23g)'%20stroke-width='3.2'%20stroke-linecap='round'/%3E%3C/svg%3E">
 <noscript><style>.lang-page[hidden],.lang-page main[hidden]{display:block}.lang-page .langues{display:none}</style></noscript>
@@ -950,14 +950,14 @@
 <body>
 <a class="evitement" href="#en-contenu">Skip to content</a>
 <div class="progression" aria-hidden="true"></div>
-<div class="lang-page" lang="en" data-lang="en" data-titre="TW-Highlight-Languages" data-description="A TiddlyWiki plugin that adds 7 languages to the official Highlight plugin, which colours code blocks: PowerShell, Windows batch files, GLSL, AutoIt, LaTeX,…" data-evitement="Skip to content" data-sommaire="Contents" data-copie-ok="Code copied to clipboard" data-copie-echec="Copy failed: the code is selected, press Ctrl+C"><header class="entete" aria-label="English">
+<div class="lang-page" lang="en" data-lang="en" data-titre="TW-Highlight-Languages" data-description="A TiddlyWiki plugin that adds 8 languages to the official Highlight plugin, which colours code blocks: WikiText (TiddlyWiki's own language), PowerShell,…" data-evitement="Skip to content" data-sommaire="Contents" data-copie-ok="Code copied to clipboard" data-copie-echec="Copy failed: the code is selected, press Ctrl+C"><header class="entete" aria-label="English">
 <div class="aurore" aria-hidden="true"><span></span><span></span><span></span></div>
 <div class="grille">
 <div class="entete-texte">
 <nav class="langues" aria-label="Language"><ul><li><button type="button" data-lang="en" lang="en" aria-pressed="true">English</button></li><li><button type="button" data-lang="fr" lang="fr" aria-pressed="false">Français</button></li></ul></nav>
 <h1>TW-Highlight-Languages</h1>
 <div class="chapo">
-<p>A TiddlyWiki plugin that adds 7 languages to the official Highlight plugin, which colours code blocks: PowerShell, Windows batch files, GLSL, AutoIt, LaTeX, nginx and Apache.</p>
+<p>A TiddlyWiki plugin that adds 8 languages to the official Highlight plugin, which colours code blocks: WikiText (TiddlyWiki's own language), PowerShell, Windows batch files, GLSL, AutoIt, LaTeX, nginx and Apache.</p>
 </div>
 <p class="badges"><img src="https://img.shields.io/badge/status-experimental-orange" alt="Status" loading="lazy" decoding="async">
 <img src="https://img.shields.io/badge/TiddlyWiki-%E2%89%A55.4.0-blue" alt="TiddlyWiki" loading="lazy" decoding="async"></p>
@@ -967,7 +967,7 @@
 <div class="grille corps">
 <nav class="sommaire" aria-labelledby="en-sommaire-titre">
 <h2 id="en-sommaire-titre">Contents</h2>
-<ol><li><a href="#en-overview">Overview</a></li><li><a href="#en-installation">Installation</a></li><li><a href="#en-development">Development</a></li><li><a href="#en-updating-highlightjs">Updating highlight.js</a></li><li><a href="#en-credits">Credits</a></li><li><a href="#en-license">License</a></li></ol>
+<ol><li><a href="#en-overview">Overview</a></li><li><a href="#en-installation">Installation</a></li><li><a href="#en-development">Development</a></li><li><a href="#en-updating-highlightjs">Updating highlight.js</a></li><li><a href="#en-updating-the-wikitext-grammar">Updating the WikiText grammar</a></li><li><a href="#en-credits">Credits</a></li><li><a href="#en-license">License</a></li></ol>
 </nav>
 <main id="en-contenu" tabindex="-1" aria-label="English">
 <article class="prose">
@@ -984,36 +984,41 @@
 </thead>
 <tbody>
 <tr>
-<td data-cell="0-0">PowerShell</td>
-<td data-cell="0-1"><code>powershell</code>, <code>ps</code>, <code>ps1</code>, <code>pwsh</code></td>
+<td data-cell="0-0">WikiText</td>
+<td data-cell="0-1"><code>tiddlywiki</code>, <code>wikitext</code>, <code>tid</code>, <code>tw</code>, <code>wiki</code></td>
 </tr>
 <tr>
-<td data-cell="1-0">Windows batch files</td>
-<td data-cell="1-1"><code>dos</code>, <code>bat</code>, <code>cmd</code></td>
+<td data-cell="1-0">PowerShell</td>
+<td data-cell="1-1"><code>powershell</code>, <code>ps</code>, <code>ps1</code>, <code>pwsh</code></td>
 </tr>
 <tr>
-<td data-cell="2-0">GLSL</td>
-<td data-cell="2-1"><code>glsl</code></td>
+<td data-cell="2-0">Windows batch files</td>
+<td data-cell="2-1"><code>dos</code>, <code>bat</code>, <code>cmd</code></td>
 </tr>
 <tr>
-<td data-cell="3-0">AutoIt</td>
-<td data-cell="3-1"><code>autoit</code></td>
+<td data-cell="3-0">GLSL</td>
+<td data-cell="3-1"><code>glsl</code></td>
 </tr>
 <tr>
-<td data-cell="4-0">LaTeX</td>
-<td data-cell="4-1"><code>latex</code>, <code>tex</code></td>
+<td data-cell="4-0">AutoIt</td>
+<td data-cell="4-1"><code>autoit</code></td>
 </tr>
 <tr>
-<td data-cell="5-0">nginx</td>
-<td data-cell="5-1"><code>nginx</code>, <code>nginxconf</code></td>
+<td data-cell="5-0">LaTeX</td>
+<td data-cell="5-1"><code>latex</code>, <code>tex</code></td>
 </tr>
 <tr>
-<td data-cell="6-0">Apache</td>
-<td data-cell="6-1"><code>apache</code>, <code>apacheconf</code></td>
+<td data-cell="6-0">nginx</td>
+<td data-cell="6-1"><code>nginx</code>, <code>nginxconf</code></td>
+</tr>
+<tr>
+<td data-cell="7-0">Apache</td>
+<td data-cell="7-1"><code>apache</code>, <code>apacheconf</code></td>
 </tr>
 </tbody>
 </table>
 </div>
+<p>WikiText is read by TiddlyWiki's own parser, so the colours match what the wiki understands. It is coloured in the browser only: in a static page rendered by Node.js, the code stays plain.</p>
 <h2 id="en-installation">Installation<a class="ancre" href="#en-installation"><span class="visuellement-cache">Link to section « Installation »</span><span aria-hidden="true">#</span></a></h2>
 <p><strong>Live demo</strong>: <a href="https://nikorion.github.io/TW-Highlight-Languages/" class="externe avec-fin" rel="noopener"><span class="mot-fin">nikorion.github.io/TW-Highlight-Languages</span></a>, to try the plugin before installing it.</p>
 <p><strong>From the nikorion plugin library</strong> (TiddlyWiki then offers each new version as an update):</p>
@@ -1033,33 +1038,36 @@
 </div>
 <p><code>pnpm build</code> alone needs <code>TIDDLYWIKI_PLUGIN_PATH</code>: point it to <code>../tw-dev/.state/TW-Highlight-Languages/plugins</code>, created by <code>pnpm dev</code>.</p>
 <h2 id="en-updating-highlightjs">Updating highlight.js<a class="ancre" href="#en-updating-highlightjs"><span class="visuellement-cache">Link to section « Updating highlight.js »</span><span aria-hidden="true">#</span></a></h2>
-<p>The grammars in <code>src/highlight-languages/modules/</code> are copied from the npm package <code>@highlightjs/cdn-assets</code>, never edited by hand. Their version must match the highlight.js bundled in TiddlyWiki; the script stops when it does not.</p>
+<p>The grammars in <code>src/highlight-languages/modules/</code>, except that of WikiText, are copied from the npm package <code>@highlightjs/cdn-assets</code>, never edited by hand. Their version must match the highlight.js bundled in TiddlyWiki; the script stops when it does not.</p>
 <ol>
 <li>Update TiddlyWiki, then install the same version of highlight.js, for example <code>pnpm add -D -E @highlightjs/cdn-assets@11.11.1</code>.</li>
 <li>Run <code>pnpm vendor:highlight</code>. It copies the grammars and updates the version in both licence tiddlers.</li>
 </ol>
 <p>To add a language, add its highlight.js name to <code>LANGUAGES</code> in <code>scripts/vendor-highlight.cjs</code> and run the same command.</p>
+<h2 id="en-updating-the-wikitext-grammar">Updating the WikiText grammar<a class="ancre" href="#en-updating-the-wikitext-grammar"><span class="visuellement-cache">Link to section « Updating the WikiText grammar »</span><span aria-hidden="true">#</span></a></h2>
+<p><code>tiddlywiki.min.js</code> is built from the WikiText analysis of the TW-CodeMirror6 editor, so that a block has the same colours in the editor and in the tiddler shown. <code>scripts/wikitext/grammar.js</code> turns the kinds of the editor into those of highlight.js.</p>
+<p>After a change to that analysis, run <code>pnpm vendor:wikitext</code>. It needs the TW-CodeMirror6 repository in <code>../../oeyoews/TW-CodeMirror6</code>. The built file is committed: building the plugin does not need that repository.</p>
 <h2 id="en-credits">Credits<a class="ancre" href="#en-credits"><span class="visuellement-cache">Link to section « Credits »</span><span aria-hidden="true">#</span></a></h2>
-<p>Grammars by the <a href="https://github.com/highlightjs/highlight.js" class="externe avec-fin" rel="noopener"><span class="icone-mot"><svg class="icone-marque" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"></path></svg> highlight.js</span> <span class="mot-fin">contributors</span></a>, BSD 3-Clause licence. Developed with assistance from Anthropic Claude for code, review and documentation.</p>
+<p>Grammars by the <a href="https://github.com/highlightjs/highlight.js" class="externe avec-fin" rel="noopener"><span class="icone-mot"><svg class="icone-marque" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"></path></svg> highlight.js</span> <span class="mot-fin">contributors</span></a>, BSD 3-Clause licence. The WikiText grammar uses <a href="https://github.com/lezer-parser" class="externe avec-fin" rel="noopener"><span class="icone-mot"><svg class="icone-marque" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"></path></svg> <span class="mot-fin">Lezer</span></span></a> by Marijn Haverbeke and the analysis of TW-CodeMirror6, a fork of the CodeMirror 6 plugin of oeyoews, both under the MIT licence. Developed with assistance from Anthropic Claude for code, review and documentation.</p>
 <h2 id="en-license">License<a class="ancre" href="#en-license"><span class="visuellement-cache">Link to section « License »</span><span aria-hidden="true">#</span></a></h2>
-<p>MIT License: see <code>LICENSE</code>. The highlight.js licence is in the plugin's <code>license</code> tab.</p>
+<p>MIT License: see <code>LICENSE</code>. The licences of highlight.js and Lezer are in the plugin's <code>license</code> tab.</p>
 </article>
 </main>
 </div>
 <footer class="pied" aria-label="English">
 <div class="grille">
-<p>Page generated from <code>README.md</code> · <time datetime="2026-12-22">December 22, 2026</time> · <a href="#en-contenu">Back to top</a></p>
+<p>Page generated from <code>README.md</code> · <time datetime="2026-12-24">December 24, 2026</time> · <a href="#en-contenu">Back to top</a></p>
 <ul class="normes" aria-label="Standards and conventions followed"><li class="norme" tabindex="0"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5.5a1.8 1.8 0 1 0 0-.01M5 8.5l7 1.5 7-1.5M12 10v4.5M9 20l3-5.5 3 5.5"></path></svg><span class="norme-libelle">WCAG 2.2 AA: no violation detected by axe-core (automated check, not exhaustive)</span></li><li class="norme" tabindex="0"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 5l-4 14"></path></svg><span class="norme-libelle">Valid HTML: html-validate, recommended rules, 0 errors</span></li><li class="norme" tabindex="0"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 8.8a15 15 0 0 1 4-2.6M22 8.8a15 15 0 0 0-8-3.7M5 12.9a10 10 0 0 1 3.5-2M19 12.9a10 10 0 0 0-3.5-2M8.5 16.4a5 5 0 0 1 7 0M12 20h.01M3 3l18 18"></path></svg><span class="norme-libelle">Offline, no trackers: system fonts, no external script or stylesheet</span></li><li class="norme" tabindex="0"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2zM6 10h.01M10 10h.01M14 10h.01M18 10h.01M7 14h10"></path></svg><span class="norme-libelle">Full keyboard support: skip link, contents (Alt+S, arrows), every control reachable</span></li><li class="norme" tabindex="0"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM10 9v6M14 9v6"></path></svg><span class="norme-libelle">Reduced motion honoured: animations off when the system asks for it</span></li></ul>
 </div>
 </footer></div>
-<div class="lang-page" lang="fr" data-lang="fr" data-titre="TW-Highlight-Languages" data-description="Un plugin TiddlyWiki qui ajoute 7 langages au plugin officiel Highlight, chargé de colorer les blocs de code : PowerShell, fichiers de commandes Windows,…" data-evitement="Aller au contenu" data-sommaire="Sommaire" data-copie-ok="Code copié dans le presse-papiers" data-copie-echec="Copie impossible : le code est sélectionné, utilisez Ctrl+C" hidden><header class="entete" aria-label="Français">
+<div class="lang-page" lang="fr" data-lang="fr" data-titre="TW-Highlight-Languages" data-description="Un plugin TiddlyWiki qui ajoute 8 langages au plugin officiel Highlight, chargé de colorer les blocs de code : WikiText (le langage de TiddlyWiki),…" data-evitement="Aller au contenu" data-sommaire="Sommaire" data-copie-ok="Code copié dans le presse-papiers" data-copie-echec="Copie impossible : le code est sélectionné, utilisez Ctrl+C" hidden><header class="entete" aria-label="Français">
 <div class="aurore" aria-hidden="true"><span></span><span></span><span></span></div>
 <div class="grille">
 <div class="entete-texte">
 <nav class="langues" aria-label="Langue"><ul><li><button type="button" data-lang="en" lang="en" aria-pressed="false">English</button></li><li><button type="button" data-lang="fr" lang="fr" aria-pressed="true">Français</button></li></ul></nav>
 <h1>TW-Highlight-Languages</h1>
 <div class="chapo">
-<p>Un plugin TiddlyWiki qui ajoute 7 langages au plugin officiel Highlight, chargé de colorer les blocs de code&nbsp;: PowerShell, fichiers de commandes Windows, GLSL, AutoIt, LaTeX, nginx et Apache.</p>
+<p>Un plugin TiddlyWiki qui ajoute 8 langages au plugin officiel Highlight, chargé de colorer les blocs de code&nbsp;: WikiText (le langage de TiddlyWiki), PowerShell, fichiers de commandes Windows, GLSL, AutoIt, LaTeX, nginx et Apache.</p>
 </div>
 <p class="badges"><img src="https://img.shields.io/badge/status-experimental-orange" alt="Status" loading="lazy" decoding="async">
 <img src="https://img.shields.io/badge/TiddlyWiki-%E2%89%A55.4.0-blue" alt="TiddlyWiki" loading="lazy" decoding="async"></p>
@@ -1069,7 +1077,7 @@
 <div class="grille corps">
 <nav class="sommaire" aria-labelledby="fr-sommaire-titre">
 <h2 id="fr-sommaire-titre">Sommaire</h2>
-<ol><li><a href="#fr-présentation">Présentation</a></li><li><a href="#fr-installation">Installation</a></li><li><a href="#fr-développement">Développement</a></li><li><a href="#fr-mettre-à-jour-highlightjs">Mettre à jour highlight.js</a></li><li><a href="#fr-crédits">Crédits</a></li><li><a href="#fr-licence">Licence</a></li></ol>
+<ol><li><a href="#fr-présentation">Présentation</a></li><li><a href="#fr-installation">Installation</a></li><li><a href="#fr-développement">Développement</a></li><li><a href="#fr-mettre-à-jour-highlightjs">Mettre à jour highlight.js</a></li><li><a href="#fr-mettre-à-jour-la-grammaire-du-wikitext">Mettre à jour la grammaire du WikiText</a></li><li><a href="#fr-crédits">Crédits</a></li><li><a href="#fr-licence">Licence</a></li></ol>
 </nav>
 <main id="fr-contenu" tabindex="-1" aria-label="Français" hidden>
 <article class="prose">
@@ -1086,36 +1094,41 @@
 </thead>
 <tbody>
 <tr>
-<td data-cell="0-0">PowerShell</td>
-<td data-cell="0-1"><code>powershell</code>, <code>ps</code>, <code>ps1</code>, <code>pwsh</code></td>
+<td data-cell="0-0">WikiText</td>
+<td data-cell="0-1"><code>tiddlywiki</code>, <code>wikitext</code>, <code>tid</code>, <code>tw</code>, <code>wiki</code></td>
 </tr>
 <tr>
-<td data-cell="1-0">Fichiers de commandes Windows</td>
-<td data-cell="1-1"><code>dos</code>, <code>bat</code>, <code>cmd</code></td>
+<td data-cell="1-0">PowerShell</td>
+<td data-cell="1-1"><code>powershell</code>, <code>ps</code>, <code>ps1</code>, <code>pwsh</code></td>
 </tr>
 <tr>
-<td data-cell="2-0">GLSL</td>
-<td data-cell="2-1"><code>glsl</code></td>
+<td data-cell="2-0">Fichiers de commandes Windows</td>
+<td data-cell="2-1"><code>dos</code>, <code>bat</code>, <code>cmd</code></td>
 </tr>
 <tr>
-<td data-cell="3-0">AutoIt</td>
-<td data-cell="3-1"><code>autoit</code></td>
+<td data-cell="3-0">GLSL</td>
+<td data-cell="3-1"><code>glsl</code></td>
 </tr>
 <tr>
-<td data-cell="4-0">LaTeX</td>
-<td data-cell="4-1"><code>latex</code>, <code>tex</code></td>
+<td data-cell="4-0">AutoIt</td>
+<td data-cell="4-1"><code>autoit</code></td>
 </tr>
 <tr>
-<td data-cell="5-0">nginx</td>
-<td data-cell="5-1"><code>nginx</code>, <code>nginxconf</code></td>
+<td data-cell="5-0">LaTeX</td>
+<td data-cell="5-1"><code>latex</code>, <code>tex</code></td>
 </tr>
 <tr>
-<td data-cell="6-0">Apache</td>
-<td data-cell="6-1"><code>apache</code>, <code>apacheconf</code></td>
+<td data-cell="6-0">nginx</td>
+<td data-cell="6-1"><code>nginx</code>, <code>nginxconf</code></td>
+</tr>
+<tr>
+<td data-cell="7-0">Apache</td>
+<td data-cell="7-1"><code>apache</code>, <code>apacheconf</code></td>
 </tr>
 </tbody>
 </table>
 </div>
+<p>Le WikiText est lu par l’analyseur de TiddlyWiki&nbsp;: les couleurs suivent donc ce que le wiki comprend. Il n’est coloré que dans le navigateur&nbsp;: dans une page statique produite par Node.js, le code reste sans couleur.</p>
 <h2 id="fr-installation">Installation<a class="ancre" href="#fr-installation"><span class="visuellement-cache">Lien vers la section « Installation »</span><span aria-hidden="true">#</span></a></h2>
 <p><strong>Démo en ligne</strong> : <a href="https://nikorion.github.io/TW-Highlight-Languages/" class="externe avec-fin" rel="noopener"><span class="mot-fin">nikorion.github.io/TW-Highlight-Languages</span></a>, pour essayer le plugin avant de l’installer.</p>
 <p><strong>Depuis la bibliothèque de plugins nikorion</strong> (TiddlyWiki propose ensuite chaque nouvelle version en mise à jour) :</p>
@@ -1135,22 +1148,25 @@
 </div>
 <p>La commande <code>pnpm build</code> seule a besoin de la variable <code>TIDDLYWIKI_PLUGIN_PATH</code>&nbsp;: faites-la pointer sur <code>../tw-dev/.state/TW-Highlight-Languages/plugins</code>, créé par <code>pnpm dev</code>.</p>
 <h2 id="fr-mettre-à-jour-highlightjs">Mettre à jour highlight.js<a class="ancre" href="#fr-mettre-à-jour-highlightjs"><span class="visuellement-cache">Lien vers la section « Mettre à jour highlight.js »</span><span aria-hidden="true">#</span></a></h2>
-<p>Les grammaires de <code>src/highlight-languages/modules/</code> sont copiées du paquet npm <code>@highlightjs/cdn-assets</code>, jamais modifiées à la main. Leur version doit être celle du highlight.js embarqué dans TiddlyWiki ; sinon, le script s’arrête.</p>
+<p>Les grammaires de <code>src/highlight-languages/modules/</code>, sauf celle du WikiText, sont copiées du paquet npm <code>@highlightjs/cdn-assets</code>, jamais modifiées à la main. Leur version doit être celle du highlight.js embarqué dans TiddlyWiki ; sinon, le script s’arrête.</p>
 <ol>
 <li>Mettez TiddlyWiki à jour, puis installez la même version de highlight.js, par exemple <code>pnpm add -D -E @highlightjs/cdn-assets@11.11.1</code>.</li>
 <li>Lancez <code>pnpm vendor:highlight</code>. Le script copie les grammaires et met à jour la version dans les deux tiddlers de licence.</li>
 </ol>
 <p>Pour ajouter un langage, ajoutez son nom highlight.js à la liste <code>LANGUAGES</code> de <code>scripts/vendor-highlight.cjs</code>, puis lancez la même commande.</p>
+<h2 id="fr-mettre-à-jour-la-grammaire-du-wikitext">Mettre à jour la grammaire du WikiText<a class="ancre" href="#fr-mettre-à-jour-la-grammaire-du-wikitext"><span class="visuellement-cache">Lien vers la section « Mettre à jour la grammaire du WikiText »</span><span aria-hidden="true">#</span></a></h2>
+<p>Le fichier <code>tiddlywiki.min.js</code> est construit à partir de l’analyse du WikiText de l’éditeur TW-CodeMirror6&nbsp;: un bloc a ainsi les mêmes couleurs dans l’éditeur et dans le tiddler affiché. Le fichier <code>scripts/wikitext/grammar.js</code> traduit les catégories de l’éditeur en celles de highlight.js.</p>
+<p>Après une modification de cette analyse, lancez <code>pnpm vendor:wikitext</code>. La commande a besoin du dépôt TW-CodeMirror6 dans <code>../../oeyoews/TW-CodeMirror6</code>. Le fichier construit est versionné&nbsp;: la construction du plugin se passe de ce dépôt.</p>
 <h2 id="fr-crédits">Crédits<a class="ancre" href="#fr-crédits"><span class="visuellement-cache">Lien vers la section « Crédits »</span><span aria-hidden="true">#</span></a></h2>
-<p>Grammaires des <a href="https://github.com/highlightjs/highlight.js" class="externe avec-fin" rel="noopener"><span class="icone-mot"><svg class="icone-marque" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"></path></svg> contributeurs</span> de <span class="mot-fin">highlight.js</span></a>, sous licence BSD à 3 clauses. Développé avec l’aide d’Anthropic Claude pour le code, la relecture et la documentation.</p>
+<p>Grammaires des <a href="https://github.com/highlightjs/highlight.js" class="externe avec-fin" rel="noopener"><span class="icone-mot"><svg class="icone-marque" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"></path></svg> contributeurs</span> de <span class="mot-fin">highlight.js</span></a>, sous licence BSD à 3 clauses. La grammaire du WikiText utilise <a href="https://github.com/lezer-parser" class="externe avec-fin" rel="noopener"><span class="icone-mot"><svg class="icone-marque" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"></path></svg> <span class="mot-fin">Lezer</span></span></a>, de Marijn Haverbeke, et l’analyse de TW-CodeMirror6, dérivé du plugin CodeMirror 6 d’oeyoews, tous deux sous licence MIT. Développé avec l’aide d’Anthropic Claude pour le code, la relecture et la documentation.</p>
 <h2 id="fr-licence">Licence<a class="ancre" href="#fr-licence"><span class="visuellement-cache">Lien vers la section « Licence »</span><span aria-hidden="true">#</span></a></h2>
-<p>Licence MIT&nbsp;: voir <code>LICENSE</code>. La licence de highlight.js se trouve dans l’onglet <code>license</code> du plugin.</p>
+<p>Licence MIT&nbsp;: voir <code>LICENSE</code>. Les licences de highlight.js et de Lezer se trouvent dans l’onglet <code>license</code> du plugin.</p>
 </article>
 </main>
 </div>
 <footer class="pied" aria-label="Français">
 <div class="grille">
-<p>Page générée depuis <code>README.fr.md</code> · <time datetime="2026-12-22">22 décembre 2026</time> · <a href="#fr-contenu">Haut de page</a></p>
+<p>Page générée depuis <code>README.fr.md</code> · <time datetime="2026-12-24">24 décembre 2026</time> · <a href="#fr-contenu">Haut de page</a></p>
 <ul class="normes" aria-label="Normes et conventions respectées"><li class="norme" tabindex="0"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5.5a1.8 1.8 0 1 0 0-.01M5 8.5l7 1.5 7-1.5M12 10v4.5M9 20l3-5.5 3 5.5"></path></svg><span class="norme-libelle">WCAG 2.2 AA : aucune violation détectée par axe-core (contrôle automatique, non exhaustif)</span></li><li class="norme" tabindex="0"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 5l-4 14"></path></svg><span class="norme-libelle">HTML valide : html-validate, règles recommandées, 0 erreur</span></li><li class="norme" tabindex="0"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 8.8a15 15 0 0 1 4-2.6M22 8.8a15 15 0 0 0-8-3.7M5 12.9a10 10 0 0 1 3.5-2M19 12.9a10 10 0 0 0-3.5-2M8.5 16.4a5 5 0 0 1 7 0M12 20h.01M3 3l18 18"></path></svg><span class="norme-libelle">Hors ligne, sans traceur : polices système, aucun script ni style externe</span></li><li class="norme" tabindex="0"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2zM6 10h.01M10 10h.01M14 10h.01M18 10h.01M7 14h10"></path></svg><span class="norme-libelle">Clavier complet : lien d’évitement, sommaire (Alt+S, flèches), tous les contrôles atteignables</span></li><li class="norme" tabindex="0"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM10 9v6M14 9v6"></path></svg><span class="norme-libelle">Mouvement réduit respecté : animations coupées si le système le demande</span></li></ul>
 </div>
 </footer></div>

@@ -1,0 +1,3 @@
+allowBuilds:
+  # its postinstall only checks the binary, installed as an optional package
+  esbuild: false

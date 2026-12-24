@@ -40,8 +40,11 @@ const grammars = LANGUAGES.map((name) => {
   return { name, source };
 });
 
-fs.rmSync(MODULES, { recursive: true, force: true });
 fs.mkdirSync(MODULES, { recursive: true });
+for (const file of fs.readdirSync(MODULES)) {
+  // The WikiText grammar comes from elsewhere: scripts/vendor-wikitext.cjs
+  if (file !== "tiddlywiki.min.js") fs.rmSync(path.join(MODULES, file));
+}
 for (const { name, source } of grammars) {
   const header = [
     "/*\\",

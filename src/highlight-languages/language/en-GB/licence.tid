@@ -34,3 +34,13 @@ THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND 
 <<<
 
 Source: https://github.com/highlightjs/highlight.js
+
+The WikiText grammar is built from the nikorion fork of the CodeMirror 6 plugin of oeyoews, and from `@lezer/common` and `@lezer/highlight`.
+
+Distributed under the MIT licence, whose text is the one at the top of this page.
+
+Copyright (c) 2024 oeyoews<br>
+Copyright (c) 2026 GOYOT Nicolas (nikorion)<br>
+Copyright (C) 2018 by Marijn Haverbeke and others
+
+Source of Lezer: https://github.com/lezer-parser

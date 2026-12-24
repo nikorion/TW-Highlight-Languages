@@ -3,9 +3,10 @@ type: text/vnd.tiddlywiki
 
 !! Overview
 
-TiddlyWiki's official Highlight plugin colours code blocks in 36 languages. This plugin adds 7 more:
+TiddlyWiki's official Highlight plugin colours code blocks in 36 languages. This plugin adds 8 more:
 
 |!Language |!Names to write after the backticks |
+|WikiText (TiddlyWiki) |`tiddlywiki`, `wikitext`, `tid`, `tw`, `wiki` |
 |PowerShell |`powershell`, `ps`, `ps1`, `pwsh` |
 |Batch files (Windows) |`dos`, `bat`, `cmd` |
 |GLSL (OpenGL shaders) |`glsl` |
@@ -26,6 +27,8 @@ Get-ChildItem -Recurse | Where-Object Length -gt 1MB
 Get-ChildItem -Recurse | Where-Object Length -gt 1MB
 ```
 
+WikiText is read by TiddlyWiki's own parser, so the colours match what the wiki understands. Code in another language inside it (a `<style>` element, for example) has its own colours.
+
 There is nothing to configure. The colours come from the Highlight plugin or from the theme.
 
 !! Requirements
@@ -37,4 +40,4 @@ Reload the wiki after installing the plugin.
 
 !! Credits
 
-The grammars come from [[highlight.js|https://highlightjs.org]], unchanged. Plugin developed with assistance from Anthropic Claude for code, review and documentation.
+The grammars come from [[highlight.js|https://highlightjs.org]], unchanged, except that of WikiText: it comes from the nikorion fork of the CodeMirror 6 editor, and uses [[Lezer|https://lezer.codemirror.net]]. Plugin developed with assistance from Anthropic Claude for code, review and documentation.

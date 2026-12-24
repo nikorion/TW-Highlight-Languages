@@ -1,9 +1,28 @@
 created: 20261222150000000
 creator: nikorion
-modified: 20261222150000000
+modified: 20261224020000000
 modifier: nikorion
 title: Demo
 type: text/vnd.tiddlywiki
+
+!! WikiText
+
+```tiddlywiki
+\procedure greet(name:"you")
+<$button class="tc-btn-invisible" actions=<<greet-action>>>
+Hello ''<<name>>''
+</$button>
+\end greet
+
+! A heading with //emphasis//
+
+* a link to [[a tiddler|HelloThere]] and a field: {{!!title}}
+* a list: {{{ [tag[Task]!has[draft.of]sort[title]limit[5]] }}}
+
+<% if [<currentTiddler>tag[Task]] %>
+<<greet "Ada">>
+<% endif %>
+```
 
 !! PowerShell
 
