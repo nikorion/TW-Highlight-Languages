@@ -49,6 +49,8 @@ pnpm build    # dist/TW-Highlight-Languages-Plugin.json and docs/ (demo wiki)
 
 `pnpm build` alone needs `TIDDLYWIKI_PLUGIN_PATH`: point it to `../tw-dev/.state/TW-Highlight-Languages/plugins`, created by `pnpm dev`.
 
+The dev wiki takes the Folio theme from the local sources of [TW-Themes](https://github.com/nikorion/TW-Themes). The demo does not hold it: it loads the published theme when it opens (`demo/online-theme.tid`), and opens with Vanilla if it cannot.
+
 ## Updating highlight.js
 
 The grammars in `src/highlight-languages/modules/`, except that of WikiText, are copied from the npm package `@highlightjs/cdn-assets`, never edited by hand. Their version must match the highlight.js bundled in TiddlyWiki; the script stops when it does not.
