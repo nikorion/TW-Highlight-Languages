@@ -5,7 +5,7 @@
 ![Status](https://img.shields.io/badge/status-experimental-orange)
 ![TiddlyWiki](https://img.shields.io/badge/TiddlyWiki-%E2%89%A55.4.0-blue)
 
-Un plugin TiddlyWiki qui ajoute 8 langages au plugin officiel Highlight, chargé de colorer les blocs de code : WikiText (le langage de TiddlyWiki), PowerShell, fichiers de commandes Windows, GLSL, AutoIt, LaTeX, nginx et Apache.
+Un plugin TiddlyWiki qui ajoute 9 langages au plugin officiel Highlight, chargé de colorer les blocs de code : WikiText (le langage de TiddlyWiki), filtres TiddlyWiki, PowerShell, fichiers de commandes Windows, GLSL, AutoIt, LaTeX, nginx et Apache.
 
 ## Présentation
 
@@ -14,6 +14,7 @@ Le plugin officiel embarque highlight.js avec 36 langages. Il exécute aussi tou
 | Langage | Noms à écrire après les accents graves |
 |---|---|
 | WikiText | `tiddlywiki`, `wikitext`, `tid`, `tw`, `wiki` |
+| Filtre TiddlyWiki seul | `tw-filter`, `filter` |
 | PowerShell | `powershell`, `ps`, `ps1`, `pwsh` |
 | Fichiers de commandes Windows | `dos`, `bat`, `cmd` |
 | GLSL | `glsl` |
@@ -23,6 +24,8 @@ Le plugin officiel embarque highlight.js avec 36 langages. Il exécute aussi tou
 | Apache | `apache`, `apacheconf` |
 
 Le WikiText est lu par l’analyseur de TiddlyWiki : les couleurs suivent donc ce que le wiki comprend. Il n’est coloré que dans le navigateur : dans une page statique produite par Node.js, le code reste sans couleur.
+
+Les filtres placés dans du WikiText (`{{{ }}}`, attribut `filter`) sont colorés avec lui. `tw-filter` sert à un bloc qui ne contient qu’un filtre : seul, `[tag[x]]` est du texte ordinaire en WikiText.
 
 ## Installation
 
@@ -62,13 +65,13 @@ Pour ajouter un langage, ajoutez son nom highlight.js à la liste `LANGUAGES` de
 
 ## Mettre à jour la grammaire du WikiText
 
-Le fichier `tiddlywiki.min.js` est construit à partir de l’analyse du WikiText de l’éditeur TW-CodeMirror6 : un bloc a ainsi les mêmes couleurs dans l’éditeur et dans le tiddler affiché. Le fichier `scripts/wikitext/grammar.js` traduit les catégories de l’éditeur en celles de highlight.js.
+Le fichier `tiddlywiki.min.js` contient `tiddlywiki` et `tw-filter`. Il est construit à partir de l’analyse du WikiText de [TW-Editor](https://github.com/nikorion/TW-Editor) : un bloc a ainsi les mêmes couleurs dans l’éditeur et dans le tiddler affiché. Le fichier `scripts/wikitext/grammar.js` traduit les catégories de l’éditeur en celles de highlight.js.
 
-Après une modification de cette analyse, lancez `pnpm vendor:wikitext`. La commande a besoin du dépôt TW-CodeMirror6 dans `../../oeyoews/TW-CodeMirror6`. Le fichier construit est versionné : la construction du plugin se passe de ce dépôt.
+Après une modification de cette analyse, lancez `pnpm vendor:wikitext`. La commande a besoin du dépôt TW-Editor à côté de celui-ci. Le fichier construit est versionné : la construction du plugin se passe de ce dépôt.
 
 ## Crédits
 
-Grammaires des [contributeurs de highlight.js](https://github.com/highlightjs/highlight.js), sous licence BSD à 3 clauses. La grammaire du WikiText utilise [Lezer](https://github.com/lezer-parser), de Marijn Haverbeke, et l’analyse de TW-CodeMirror6, dérivé du plugin CodeMirror 6 d’oeyoews, tous deux sous licence MIT. Développé avec l’aide d’Anthropic Claude pour le code, la relecture et la documentation.
+Grammaires des [contributeurs de highlight.js](https://github.com/highlightjs/highlight.js), sous licence BSD à 3 clauses. La grammaire du WikiText utilise [Lezer](https://github.com/lezer-parser), de Marijn Haverbeke, et l’analyse de TW-Editor, dérivée du plugin CodeMirror 6 d’oeyoews, tous deux sous licence MIT. Développé avec l’aide d’Anthropic Claude pour le code, la relecture et la documentation.
 
 ## Licence
 

@@ -2,7 +2,7 @@
 "use strict";
 
 // Builds src/highlight-languages/modules/tiddlywiki.min.js: the WikiText analysis of the CodeMirror 6
-// editor (repository TW-CodeMirror6, cloned in ../../oeyoews), turned into a highlight.js grammar by
+// editor (repository TW-Editor, cloned next to this one), turned into highlight.js grammars by
 // scripts/wikitext/grammar.js. Run it again whenever that analysis changes. The built file is
 // committed: neither the CI nor the users of the plugin need the other repository.
 
@@ -11,8 +11,8 @@ const path = require("path");
 const esbuild = require("esbuild");
 
 const ROOT = path.join(__dirname, "..");
-const EDITOR = path.join(ROOT, "..", "..", "oeyoews", "TW-CodeMirror6");
-const ANALYSIS = path.join(EDITOR, "packages", "lang-tiddlywiki", "src", "wikitext.ts");
+const EDITOR = path.join(ROOT, "..", "TW-Editor");
+const ANALYSIS = path.join(EDITOR, "engine", "wikitext", "wikitext.js");
 const OUTPUT = path.join(ROOT, "src", "highlight-languages", "modules", "tiddlywiki.min.js");
 const LEZER = ["@lezer/common", "@lezer/highlight"];
 
@@ -20,10 +20,10 @@ const readJson = (...parts) => JSON.parse(fs.readFileSync(path.join(...parts), "
 const packageDir = (name) => path.join(ROOT, "node_modules", ...name.split("/"));
 
 if (!fs.existsSync(ANALYSIS)) {
-  console.error(`${ANALYSIS} not found: clone TW-CodeMirror6 there first.`);
+  console.error(`${ANALYSIS} not found: clone TW-Editor there first.`);
   process.exit(1);
 }
-const editorVersion = readJson(EDITOR, "src", "tiddlywiki-codemirror-6", "plugin.info").version;
+const editorVersion = readJson(EDITOR, "src", "editor", "plugin.info").version;
 
 const { outputFiles } = esbuild.buildSync({
   entryPoints: [path.join(__dirname, "wikitext", "grammar.js")],
@@ -42,7 +42,7 @@ const { outputFiles } = esbuild.buildSync({
 });
 
 const sources = [
-  `TW-CodeMirror6 ${editorVersion}`,
+  `TW-Editor ${editorVersion}`,
   ...LEZER.map((name) => `${name} ${readJson(packageDir(name), "package.json").version}`),
 ].join(", ");
 const header = [
@@ -51,7 +51,7 @@ const header = [
   "type: application/javascript",
   "module-type: highlight",
   "\\*/",
-  `/*! WikiText grammar, built from ${sources} (MIT) */`,
+  `/*! WikiText and filter grammars, built from ${sources} (MIT) */`,
   "",
 ].join("\n");
 fs.writeFileSync(OUTPUT, `${header}${outputFiles[0].text.trimEnd()}\n`);

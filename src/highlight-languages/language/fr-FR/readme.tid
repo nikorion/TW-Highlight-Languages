@@ -3,10 +3,11 @@ type: text/vnd.tiddlywiki
 
 !! Aperçu
 
-Le plugin officiel Highlight de TiddlyWiki colore les blocs de code de 36 langages. Ce plugin en ajoute 8 :
+Le plugin officiel Highlight de TiddlyWiki colore les blocs de code de 36 langages. Ce plugin en ajoute 9 :
 
 |!Langage |!Noms à écrire après les accents graves |
 |WikiText (TiddlyWiki) |`tiddlywiki`, `wikitext`, `tid`, `tw`, `wiki` |
+|Filtre TiddlyWiki seul |`tw-filter`, `filter` |
 |PowerShell |`powershell`, `ps`, `ps1`, `pwsh` |
 |Fichiers de commandes Windows |`dos`, `bat`, `cmd` |
 |GLSL (shaders OpenGL) |`glsl` |
@@ -28,6 +29,12 @@ Get-ChildItem -Recurse | Where-Object Length -gt 1MB
 ```
 
 Le WikiText est lu par l’analyseur de TiddlyWiki : les couleurs suivent donc ce que le wiki comprend. Le code d’un autre langage qu’il contient (un élément `<style>`, par exemple) garde ses propres couleurs.
+
+Un filtre placé dans du WikiText est coloré avec lui. Pour un bloc qui ne contient qu’un filtre, écrivez `tw-filter` :
+
+```tw-filter
+[tag[Task]!has[done]] :sort:number[get[priority]] +[limit[5]]
+```
 
 Il n’y a rien à régler. Les couleurs viennent du plugin Highlight ou du thème.
 

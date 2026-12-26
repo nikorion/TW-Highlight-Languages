@@ -5,7 +5,7 @@
 ![Status](https://img.shields.io/badge/status-experimental-orange)
 ![TiddlyWiki](https://img.shields.io/badge/TiddlyWiki-%E2%89%A55.4.0-blue)
 
-A TiddlyWiki plugin that adds 8 languages to the official Highlight plugin, which colours code blocks: WikiText (TiddlyWiki's own language), PowerShell, Windows batch files, GLSL, AutoIt, LaTeX, nginx and Apache.
+A TiddlyWiki plugin that adds 9 languages to the official Highlight plugin, which colours code blocks: WikiText (TiddlyWiki's own language), TiddlyWiki filters, PowerShell, Windows batch files, GLSL, AutoIt, LaTeX, nginx and Apache.
 
 ## Overview
 
@@ -14,6 +14,7 @@ The official plugin bundles highlight.js with 36 languages. It also runs every T
 | Language | Names to write after the backticks |
 |---|---|
 | WikiText | `tiddlywiki`, `wikitext`, `tid`, `tw`, `wiki` |
+| TiddlyWiki filter on its own | `tw-filter`, `filter` |
 | PowerShell | `powershell`, `ps`, `ps1`, `pwsh` |
 | Windows batch files | `dos`, `bat`, `cmd` |
 | GLSL | `glsl` |
@@ -23,6 +24,8 @@ The official plugin bundles highlight.js with 36 languages. It also runs every T
 | Apache | `apache`, `apacheconf` |
 
 WikiText is read by TiddlyWiki's own parser, so the colours match what the wiki understands. It is coloured in the browser only: in a static page rendered by Node.js, the code stays plain.
+
+Filters inside WikiText (`{{{ }}}`, a `filter` attribute) are coloured with it. `tw-filter` is for a block that holds only a filter: WikiText reads `[tag[x]]` alone as plain text.
 
 ## Installation
 
@@ -62,13 +65,13 @@ To add a language, add its highlight.js name to `LANGUAGES` in `scripts/vendor-h
 
 ## Updating the WikiText grammar
 
-`tiddlywiki.min.js` is built from the WikiText analysis of the TW-CodeMirror6 editor, so that a block has the same colours in the editor and in the tiddler shown. `scripts/wikitext/grammar.js` turns the kinds of the editor into those of highlight.js.
+`tiddlywiki.min.js` holds both `tiddlywiki` and `tw-filter`. It is built from the WikiText analysis of [TW-Editor](https://github.com/nikorion/TW-Editor), so that a block has the same colours in the editor and in the tiddler shown. `scripts/wikitext/grammar.js` turns the kinds of the editor into those of highlight.js.
 
-After a change to that analysis, run `pnpm vendor:wikitext`. It needs the TW-CodeMirror6 repository in `../../oeyoews/TW-CodeMirror6`. The built file is committed: building the plugin does not need that repository.
+After a change to that analysis, run `pnpm vendor:wikitext`. It needs the TW-Editor repository next to this one. The built file is committed: building the plugin does not need that repository.
 
 ## Credits
 
-Grammars by the [highlight.js contributors](https://github.com/highlightjs/highlight.js), BSD 3-Clause licence. The WikiText grammar uses [Lezer](https://github.com/lezer-parser) by Marijn Haverbeke and the analysis of TW-CodeMirror6, a fork of the CodeMirror 6 plugin of oeyoews, both under the MIT licence. Developed with assistance from Anthropic Claude for code, review and documentation.
+Grammars by the [highlight.js contributors](https://github.com/highlightjs/highlight.js), BSD 3-Clause licence. The WikiText grammar uses [Lezer](https://github.com/lezer-parser) by Marijn Haverbeke and the analysis of TW-Editor, derived from the CodeMirror 6 plugin of oeyoews, both under the MIT licence. Developed with assistance from Anthropic Claude for code, review and documentation.
 
 ## License
 
