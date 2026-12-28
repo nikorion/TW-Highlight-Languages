@@ -1,0 +1,18 @@
+title: $:/snippets/ListTaggedCascade
+type: text/vnd.tiddlywiki
+
+<!-- Copy of the core (Control panel, Cascades: the list of filters), with the filters coloured as tw-filter when the
+Highlight plugin is active. Compare on each TiddlyWiki upgrade. -->
+\whitespace trim
+{{||$:/language/ControlPanel/Cascades/TagPrompt}}
+
+<ol>
+<$list filter="[all[shadows+tiddlers]tag<currentTiddler>]">
+<li>
+<div>
+<$link><$text text=<<currentTiddler>>/></$link>
+</div>
+<$codeblock code={{!!text}} language={{{ [[$:/plugins/tiddlywiki/highlight/highlightblock.js]is[shadow]then[tw-filter]] }}}/>
+</li>
+</$list>
+</ol>

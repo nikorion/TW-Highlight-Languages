@@ -1,6 +1,7 @@
 title: $:/plugins/nikorion/highlight-languages/language/fr-FR/history
 type: text/vnd.tiddlywiki
 
+* ''0.3.1'' (2026-12-28) -- Les filtres de l’onglet Cascades, dans le panneau de contrôle, sont colorés.
 * ''0.3.0'' (2026-12-26) -- `tw-filter`, pour un filtre TiddlyWiki seul. Dans le WikiText, les variables à valeurs multiples, `(nom)`, et le préfixe `=>` sont reconnus dans les filtres.
 * ''0.2.0'' (2026-12-24) -- WikiText, le langage de TiddlyWiki, avec les couleurs de l’éditeur CodeMirror 6 (version nikorion).
 * ''0.1.0'' (2026-12-22) -- Première version : PowerShell, fichiers de commandes Windows, GLSL, AutoIt, LaTeX, nginx et Apache, tirés de highlight.js 11.11.1.
