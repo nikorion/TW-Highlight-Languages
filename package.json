@@ -1,6 +1,6 @@
 {
   "name": "tw-highlight-languages",
-  "version": "0.3.1",
+  "version": "0.3.2",
   "description": "TiddlyWiki plugin adding languages to the official Highlight plugin",
   "private": true,
   "type": "module",
