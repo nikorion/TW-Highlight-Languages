@@ -41,6 +41,12 @@ const highlighter = tagHighlighter([
   { tag: [t.tagName, t.special(t.tagName)], class: "name" },
 ]);
 
+// The name highlight.js knows a language by: a $$$ block gives a type (text/css), which the Highlight plugin maps
+const languageName = (label, hljs) =>
+  hljs.getLanguage(label)
+    ? label
+    : ($tw.wiki.getTiddlerText(`$:/config/HighlightPlugin/TypeMappings/${label}`) || "").trim();
+
 // The parts in another language: ``` and $$$ blocks, <style>, <script>, style attributes
 function nestedCode(tree, code, hljs) {
   const parts = [];
@@ -54,7 +60,7 @@ function nestedCode(tree, code, hljs) {
       let inside = "EmbeddedText";
       if (name === "CodeBlock" || name === "TypedBlock") {
         const label = node.getChild("CodeLanguage");
-        language = label ? code.slice(label.from, label.to).trim().toLowerCase() : "";
+        language = label ? languageName(code.slice(label.from, label.to).trim().toLowerCase(), hljs) : "";
         inside = "CodeText";
       } else if (name === "StyleElement") {
         language = "css";
