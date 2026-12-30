@@ -6,7 +6,7 @@
   "source": "https://github.com/nikorion/TW-Highlight-Languages",
   "list": "readme license history",
   "dependents": "$:/plugins/tiddlywiki/highlight",
-  "version": "0.3.2",
+  "version": "0.3.3",
   "stability": "STABILITY_1_EXPERIMENTAL",
   "core-version": ">=5.4.0",
   "type": "application/json",

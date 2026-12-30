@@ -1,6 +1,7 @@
 title: $:/plugins/nikorion/highlight-languages/language/fr-FR/history
 type: text/vnd.tiddlywiki
 
+* ''0.3.3'' (2026-12-30) -- Dans le WikiText, la classe écrite après la marque d’un élément de liste, `*.done`, est colorée comme une classe.
 * ''0.3.2'' (2026-12-29) -- Dans le WikiText, le contenu entre triples guillemets, `"""…"""`, et celui d’un bloc `$$$text/css` sont colorés, de même qu’un tableau dont la légende est sous les lignes.
 * ''0.3.1'' (2026-12-28) -- Les filtres de l’onglet Cascades, dans le panneau de contrôle, sont colorés.
 * ''0.3.0'' (2026-12-26) -- `tw-filter`, pour un filtre TiddlyWiki seul. Dans le WikiText, les variables à valeurs multiples, `(nom)`, et le préfixe `=>` sont reconnus dans les filtres.

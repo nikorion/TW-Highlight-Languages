@@ -1,6 +1,7 @@
 title: $:/plugins/nikorion/highlight-languages/language/en-GB/history
 type: text/vnd.tiddlywiki
 
+* ''0.3.3'' (2026-12-30) -- In WikiText, the class written after the mark of a list item, `*.done`, is coloured as a class.
 * ''0.3.2'' (2026-12-29) -- In WikiText, what is written between triple quotes, `"""…"""`, and in a `$$$text/css` block has its colours, as does a table whose caption is below its rows.
 * ''0.3.1'' (2026-12-28) -- The filters of the Cascades tab, in the control panel, are coloured.
 * ''0.3.0'' (2026-12-26) -- `tw-filter`, for a TiddlyWiki filter on its own. In WikiText, multi-valued variables, `(name)`, and the `=>` prefix are recognised in filters.
